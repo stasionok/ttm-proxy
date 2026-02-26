@@ -1,0 +1,5 @@
+.idea/
+node_modules/
+.env
+bun.lockb
+*.log
